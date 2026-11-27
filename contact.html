@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover MyStay Nepal, a welcoming family homestay experience in Nepal. Explore rooms, amenities and photographs.">
+<title>Booking Enquiry | MyStay Nepal</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><header class="site-header">
+  <a class="brand" href="index.html" aria-label="MyStay Nepal home">
+    <span class="brand-mark">M</span><span><strong>MyStay Nepal</strong><small>A HOME AWAY FROM HOME</small></span>
+  </a>
+  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a><a href="about.html">Our Story</a><a href="rooms.html">Rooms</a>
+    <a href="amenities.html">Amenities</a><a href="gallery.html">Gallery</a>
+    <a class="nav-cta" href="contact.html">Enquire Now <span>↗</span></a>
+  </nav>
+</header><main>
+<section class="page-hero page-hero-contact"><div class="page-hero-overlay"></div><div class="page-hero-copy"><p class="eyebrow light">LET'S PLAN YOUR VISIT</p><h1>Your Nepal journey<br><em>starts here.</em></h1><p>Questions about rooms or your stay? Send us an enquiry.</p></div></section>
+<section class="contact-layout section-wrap"><div class="contact-intro"><p class="eyebrow">GET IN TOUCH</p><h2 class="section-title">We would love<br><em>to hear from you.</em></h2><p>Tell us a little about your plans. The family can follow up to discuss room options, rates and availability.</p><div class="contact-detail"><span>LOCATION</span><strong>Nepal</strong></div><div class="contact-detail"><span>BOOKING</span><strong>Enquiry first · confirmation by host</strong></div><p class="small-note">Add the verified homestay address, phone number, WhatsApp and email here before making the website public.</p></div>
+<form class="booking-form" id="booking-form">
+<h3>Send a booking enquiry</h3><p class="form-note">Fields marked * are required.</p>
+<div class="form-row"><label for="guest-name">Full name *</label><input id="guest-name" name="name" autocomplete="name" required></div>
+<div class="form-row"><label for="guest-email">Email address *</label><input id="guest-email" name="email" type="email" autocomplete="email" required></div>
+<div class="form-row"><label for="guest-phone">Phone / WhatsApp</label><input id="guest-phone" name="phone" autocomplete="tel"></div>
+<div class="form-two"><div class="form-row"><label for="checkin">Check-in *</label><input id="checkin" name="checkin" type="date" required></div><div class="form-row"><label for="checkout">Check-out *</label><input id="checkout" name="checkout" type="date" required></div></div>
+<div class="form-two"><div class="form-row"><label for="guests">Number of guests *</label><select id="guests" name="guests" required><option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div><div class="form-row"><label for="room">Room preference</label><select id="room" name="room"><option>Not sure yet</option><option>Classic Room</option><option>Deluxe Room</option><option>Family Stay</option></select></div></div>
+<div class="form-row"><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Tell us about your plans or questions..."></textarea></div>
+<label class="consent"><input type="checkbox" required> I understand this is an enquiry and my stay is not confirmed until the host responds.</label>
+<button class="btn btn-dark form-submit" type="submit">Prepare enquiry <span>↗</span></button>
+<div id="form-result" class="form-result" role="status" aria-live="polite"></div>
+<p class="small-note">Demonstration form: this static website does not transmit or store personal information. Connect a secure booking backend before collecting real guest enquiries.</p>
+</form></section>
+</main><footer class="footer">
+  <div class="footer-main">
+    <div><a class="footer-brand" href="index.html">MyStay Nepal</a><p>A welcoming place to pause, connect and experience Nepal.</p></div>
+    <div><h3>Explore</h3><a href="about.html">Our story</a><a href="rooms.html">Rooms</a><a href="amenities.html">Amenities</a><a href="gallery.html">Gallery</a></div>
+    <div><h3>Plan your stay</h3><a href="contact.html">Booking enquiry</a><p>Nepal</p><p>Contact details can be added before launch.</p></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 MyStay Nepal</span><span>Designed with care in mind · Nepal</span></div>
+</footer></body></html>
